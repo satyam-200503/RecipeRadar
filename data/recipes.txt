@@ -1,0 +1,10 @@
+Plain Maggi:maggi,water
+Masala Maggi:maggi,oil,onion,tomato,water
+Bread Omelette:bread,eggs,oil,onion,salt
+Masala Omelette:chilli,eggs,oil,onion,salt
+Cheese Toast:bread,butter,cheese
+Jeera Rice:cumin,ghee,rice,salt,water
+Curd Rice:curd,oil,rice,salt
+Poha:lemon,oil,onion,peanuts,poha,salt
+Aloo Paratha:flour,oil,onion,potato,salt
+Banana Milkshake:banana,milk,sugar
